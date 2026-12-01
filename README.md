@@ -6,4 +6,5 @@ Live output link: https://yuasign333.github.io/Kalinga-A-Digital-Mental-Health-C
 
 POSTER:
 
-![Uploading Kalinga mental health campaign poster.png…]()
+<img width="1545" height="1999" alt="Kalinga mental health campaign poster" src="https://github.com/user-attachments/assets/d31fef8c-6ae5-4902-aea1-ca3a66a85adb" />
+
